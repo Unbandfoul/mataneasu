@@ -8,7 +8,7 @@
   },
   "dependencies": {
     "@octokit/rest": "latest",
-    "@whiskeysockets/baileys": "github:GrenXbaileys/GrenXbaileys",
+    "@bellaxtech/baileys": "^1.2.9",
     "@icanseeuanywhere/telekaf": "latest",
     "jimp": "^1.6.1",
     "axios": "^1.11.0",
@@ -18,12 +18,7 @@
     "mongoose": "^8.4.0",
     "moment-timezone": "^0.5.45",
     "ms": "^2.1.3",
-    "form-data": "^4.0.0",
-    "@hapi/boom": "^10.0.1",
-    "acorn": "^8.12.1",
-    "@resvg/resvg-js": "^2.6.2",
-    "node-html-to-image": "^5.0.0",
-    "satori": "^0.10.14"
+    "form-data": "^4.0.0"
   },
   "engines": {
     "node": ">=18"
