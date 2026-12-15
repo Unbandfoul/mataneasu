@@ -8,8 +8,7 @@
   },
   "dependencies": {
     "@octokit/rest": "latest",
-    "@bellaxtech/baileys": "^1.2.9",
-    "@icanseeuanywhere/telekaf": "latest",
+    "@whiskeysockets/baileys": "github:senzystur/newbails",
     "jimp": "^1.6.1",
     "axios": "^1.11.0",
     "node-html-to-image": "latest",
